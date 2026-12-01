@@ -1,0 +1,26 @@
+# local data and generated files
+/Dataset/
+/features_motion/
+training/outputs/
+training/training_cache/
+ablation/cache/
+ablation/outputs/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.npy
+*.pkl
+*.pt
+*.weights.h5
+__pycache__/
+.venv*/
+
+# credentials: never commit
+Credential/
+.env
+.env.*
+!.env.example
+firebase*.json
+*.pem
+*.key

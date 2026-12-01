@@ -1,0 +1,5 @@
+# Step 03 (used with Python 3.10; also verified with 3.13, CPU)
+tensorflow-cpu==2.21.0
+keras==3.12.4
+h5py==3.14.0
+numpy==2.2.6

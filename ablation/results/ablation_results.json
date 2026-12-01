@@ -1,0 +1,205 @@
+{
+ "metrics": {
+  "V0": {
+   "video": {
+    "n": 300,
+    "TP": 140,
+    "TN": 146,
+    "FP": 4,
+    "FN": 10,
+    "acc": 95.33,
+    "ci": [
+     92.32,
+     97.2
+    ],
+    "prec": 97.22,
+    "rec": 93.33,
+    "spec": 97.33,
+    "f1": 95.24,
+    "auc": 0.996
+   },
+   "window": {
+    "n": 979,
+    "TP": 466,
+    "TN": 470,
+    "FP": 17,
+    "FN": 26,
+    "acc": 95.61,
+    "ci": [
+     94.14,
+     96.72
+    ],
+    "prec": 96.48,
+    "rec": 94.72,
+    "spec": 96.51,
+    "f1": 95.59,
+    "auc": 0.9932
+   }
+  },
+  "V1": {
+   "video": {
+    "n": 300,
+    "TP": 94,
+    "TN": 147,
+    "FP": 3,
+    "FN": 56,
+    "acc": 80.33,
+    "ci": [
+     75.46,
+     84.44
+    ],
+    "prec": 96.91,
+    "rec": 62.67,
+    "spec": 98.0,
+    "f1": 76.11,
+    "auc": 0.8583
+   },
+   "window": {
+    "n": 979,
+    "TP": 332,
+    "TN": 476,
+    "FP": 11,
+    "FN": 160,
+    "acc": 82.53,
+    "ci": [
+     80.03,
+     84.78
+    ],
+    "prec": 96.79,
+    "rec": 67.48,
+    "spec": 97.74,
+    "f1": 79.52,
+    "auc": 0.8091
+   },
+   "mcnemar": {
+    "only_V0_correct": 46,
+    "only_variant_correct": 1,
+    "p_exact": 6.821210263296962e-13,
+    "flips_fight": 46,
+    "flips_nonfight": 1
+   }
+  },
+  "V2": {
+   "video": {
+    "n": 300,
+    "TP": 91,
+    "TN": 147,
+    "FP": 3,
+    "FN": 59,
+    "acc": 79.33,
+    "ci": [
+     74.39,
+     83.53
+    ],
+    "prec": 96.81,
+    "rec": 60.67,
+    "spec": 98.0,
+    "f1": 74.59,
+    "auc": 0.8578
+   },
+   "window": {
+    "n": 979,
+    "TP": 327,
+    "TN": 476,
+    "FP": 11,
+    "FN": 165,
+    "acc": 82.02,
+    "ci": [
+     79.49,
+     84.3
+    ],
+    "prec": 96.75,
+    "rec": 66.46,
+    "spec": 97.74,
+    "f1": 78.8,
+    "auc": 0.8043
+   },
+   "mcnemar": {
+    "only_V0_correct": 49,
+    "only_variant_correct": 1,
+    "p_exact": 9.059419880941277e-14,
+    "flips_fight": 49,
+    "flips_nonfight": 1
+   }
+  },
+  "V3": {
+   "video": {
+    "n": 300,
+    "TP": 91,
+    "TN": 147,
+    "FP": 3,
+    "FN": 59,
+    "acc": 79.33,
+    "ci": [
+     74.39,
+     83.53
+    ],
+    "prec": 96.81,
+    "rec": 60.67,
+    "spec": 98.0,
+    "f1": 74.59,
+    "auc": 0.8564
+   },
+   "window": {
+    "n": 979,
+    "TP": 327,
+    "TN": 475,
+    "FP": 12,
+    "FN": 165,
+    "acc": 81.92,
+    "ci": [
+     79.39,
+     84.2
+    ],
+    "prec": 96.46,
+    "rec": 66.46,
+    "spec": 97.54,
+    "f1": 78.7,
+    "auc": 0.804
+   },
+   "mcnemar": {
+    "only_V0_correct": 49,
+    "only_variant_correct": 1,
+    "p_exact": 9.059419880941277e-14,
+    "flips_fight": 49,
+    "flips_nonfight": 1
+   }
+  }
+ },
+ "gate_stats": {
+  "Fight": {
+   "windows": 492,
+   "invoked": 351,
+   "blocked_persons": 126,
+   "blocked_interaction": 15,
+   "passive_veto": 6,
+   "invoked_only_via_shortcut": 10,
+   "videos": 150,
+   "videos_no_window_invoked": 30,
+   "videos_all_windows_invoked": 99
+  },
+  "NonFight": {
+   "windows": 487,
+   "invoked": 153,
+   "blocked_persons": 310,
+   "blocked_interaction": 24,
+   "passive_veto": 10,
+   "invoked_only_via_shortcut": 6,
+   "videos": 150,
+   "videos_no_window_invoked": 95,
+   "videos_all_windows_invoked": 39
+  },
+  "All": {
+   "windows": 979,
+   "invoked": 504,
+   "blocked_persons": 436,
+   "blocked_interaction": 39,
+   "passive_veto": 16,
+   "invoked_only_via_shortcut": 16,
+   "videos": 300,
+   "videos_no_window_invoked": 125,
+   "videos_all_windows_invoked": 138
+  }
+ },
+ "threshold": 0.68
+}
